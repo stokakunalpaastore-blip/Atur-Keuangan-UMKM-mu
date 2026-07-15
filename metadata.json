@@ -1,0 +1,6 @@
+{
+  "name": "Atur Keuangan UMKM",
+  "description": "Aplikasi pencatatan arus kas (masuk/keluar) dan target tabungan untuk UMKM dengan visualisasi grafik profesional dan penyimpanan offline.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
